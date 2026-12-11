@@ -1,0 +1,18 @@
+{
+    "id": 45091362,
+    "name": "Geometric Dimension",
+    "author": "Lemons",
+    "creators": ["Lemons"],
+    "verifier": "SourCS",
+    "verification": "https://www.youtube.com/watch?v=IilQ5eZvCb8",
+    "percentToQualify": 100,
+    "password": "Free to Copy",
+    "records": [
+        {
+            "user": "SourCS",
+            "link": "https://www.youtube.com/watch?v=IilQ5eZvCb8",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
