@@ -1,0 +1,18 @@
+{
+    "id": 125746520,
+    "name": "Stomp",
+    "author": "rav3nnn",
+    "creators": ["rav3nnn"],
+    "verifier": "SourCS",
+    "verification": "https://www.youtube.com/watch?v=Ggj-rU6lSWo",
+    "percentToQualify": 100,
+    "password": "Free to Copy",
+    "records": [
+        {
+            "user": "SourCS",
+            "link": "https://www.youtube.com/watch?v=Ggj-rU6lSWo",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
